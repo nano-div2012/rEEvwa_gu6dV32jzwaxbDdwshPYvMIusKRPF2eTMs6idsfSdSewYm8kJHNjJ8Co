@@ -1,6 +1,14 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Hanzzbypass",
+  "packageName": "com.banggus.tools",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "camera",
+    "audio",
+    "video",
+    "location",
+    "notification",
+    "bluetooth",
+    "vibrate"
+  ]
 }
